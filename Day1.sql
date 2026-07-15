@@ -32,7 +32,7 @@ Values
 (102,"Babu"),
 (103,"Ram");
 
-#in single line
+-- in single line
 INSERT INTO Student VALUES(104,"Laxman")
 
 
